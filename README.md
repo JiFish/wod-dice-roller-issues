@@ -1,1 +1,1 @@
-# wod-dice-roller-issues
+# [Post Issues Here](https://github.com/JiFish/wod-dice-roller-issues/issues)
